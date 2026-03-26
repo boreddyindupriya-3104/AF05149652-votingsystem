@@ -1,0 +1,1 @@
+The Voting System is a Java-based application developed using JDBC and MySQL to manage the voting process digitally. It allows users to register voters, cast votes, and store results securely in a database. The system ensures that each voter can vote only once, maintaining fairness and accuracy.
